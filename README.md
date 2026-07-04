@@ -1,5 +1,11 @@
 # AgentZERO / OpenZero AIOS
 
+## Featured TalkToAI Ecosystem Video
+
+[![TalkToAI: Sovereignty Through ZeroThink and OpenZero Infrastructure](https://i.ytimg.com/vi/R52hsRdCmSM/hqdefault.jpg)](https://www.youtube.com/watch?v=R52hsRdCmSM)
+
+A public overview of ZeroThink, OpenZero, FreeWebPanel, ZSEC, and the wider TalkToAI infrastructure. Watch it here: https://www.youtube.com/watch?v=R52hsRdCmSM
+
 <div align="center">
   <img src="https://github.com/ResearchForumOnline/AgentZERO/raw/main/Screenshot_21.png" width="800" alt="OpenZero control panel screenshot">
 </div>
@@ -140,3 +146,4 @@ This repository can include public source, screenshots, docs, demos, and release
 - ZT: https://github.com/ResearchForumOnline/ZT
 - ZSEC Auto Updates: https://github.com/ResearchForumOnline/ZSEC
 - FreeWebPanel: https://github.com/ResearchForumOnline/FreeWebPanel
+
