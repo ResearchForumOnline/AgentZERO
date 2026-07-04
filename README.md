@@ -36,6 +36,27 @@ It is designed as a practical AI systems project: run locally where possible, ke
 - ZeroMint AIOS screenshots, release notes, and public install direction.
 - Links into TalkToAI, ZERO, ZeroThink, and ZSEC.
 
+
+## Downloads, Releases, And Discovery
+
+| Need | Link |
+| --- | --- |
+| GitHub repository | https://github.com/ResearchForumOnline/AgentZERO |
+| Source ZIP | https://github.com/ResearchForumOnline/AgentZERO/archive/refs/heads/main.zip |
+| GitHub releases | https://github.com/ResearchForumOnline/AgentZERO/releases |
+| TalkToAI ecosystem | https://talktoai.org/ |
+| Docs hub | https://docs.talktoai.org/ |
+
+OpenZero AIOS public material for local AI agents, server-based assistant workflows, browser/terminal automation research, and AI workstation deployment notes.
+
+Use the hosted OpenZero installer for active installs, or clone this repo to review the public project material.
+
+~~~bash
+curl -fsSL https://openzero.talktoai.org/install.sh | bash
+~~~
+
+Search-friendly topics: OpenZero AIOS, local AI workstation, self-hosted AI agent, server AI assistant, browser automation, terminal automation, ZeroThink bridge, TalkToAI ecosystem.
+
 ## Public Links
 
 | Area | Link |
